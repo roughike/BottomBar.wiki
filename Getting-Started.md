@@ -1,5 +1,9 @@
 ## Contents
 
+* [Project setup](https://github.com/roughike/BottomBar/wiki/Getting-Started#project-setup)
+* [Hello World!](https://github.com/roughike/BottomBar/wiki/Getting-Started#hello-world)
+* [Attaching to layout & specifying items](https://github.com/roughike/BottomBar/wiki/Getting-Started#attaching-to-layout--specifying-items)
+
 ## Project setup
 
 First you have to import the BottomBar library to your Android project. Add this to your _application-level_ (the one inside your app module) build.gradle:
