@@ -9,7 +9,7 @@
 First you have to import the BottomBar library to your Android project. Add this to your _application-level_ (the one inside your app module) build.gradle:
 
 ```groovy
-compile 'com.roughike:bottom-bar:1.2.6'
+compile 'com.roughike:bottom-bar:1.3.9'
 ```
 
 Sync your project and you're ready! The wonderful BottomBar is ready to use.
@@ -68,7 +68,8 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         mBottomBar = BottomBar.attach(this, savedInstanceState);
-        mBottomBar.setItemsFromMenu(R.menu.bottombar_menu, new OnMenuTabClickListener() {
+        mBottomBar.setItems(R.menu.bottombar_menu);
+        mBottomBar.setOnMenuTabClickListener(new OnMenuTabClickListener() {
             @Override
             public void onMenuTabSelected(@IdRes int menuItemId) {
                 if (resId == R.id.bb_menu_recents) {
